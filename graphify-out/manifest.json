@@ -1,0 +1,38 @@
+{
+  "MLP-Plan.md": {
+    "mtime": 1795950688.7617757,
+    "seen": 1796011043.2820654,
+    "ast_hash": "5cb3d8e50094ef18d69e928515b403a3",
+    "semantic_hash": "5cb3d8e50094ef18d69e928515b403a3"
+  },
+  "Problem-Definition.md": {
+    "mtime": 1795935662.1252294,
+    "seen": 1796011043.2820754,
+    "ast_hash": "f930a1a933fd76e061507632fe18d74a",
+    "semantic_hash": "f930a1a933fd76e061507632fe18d74a"
+  },
+  "catatan.md": {
+    "mtime": 1795978608.302832,
+    "seen": 1796011043.2820807,
+    "ast_hash": "b99f30d59b41423d08fa69dfddad539c",
+    "semantic_hash": "b99f30d59b41423d08fa69dfddad539c"
+  },
+  "penjelasan-perpebedaan.md": {
+    "mtime": 1795975658.422459,
+    "seen": 1796011043.2820833,
+    "ast_hash": "6a1c5215fca3f6a6ee11019fd1e8c4dd",
+    "semantic_hash": "6a1c5215fca3f6a6ee11019fd1e8c4dd"
+  },
+  "perubahan.md": {
+    "mtime": 1795942940.2293673,
+    "seen": 1796011043.2820854,
+    "ast_hash": "58883ed01a5221a04ba5f6601d92e2d7",
+    "semantic_hash": "58883ed01a5221a04ba5f6601d92e2d7"
+  },
+  "workflow.md": {
+    "mtime": 1795934784.742884,
+    "seen": 1796011043.282087,
+    "ast_hash": "e389beea08fe34c45c225eb835f86a44",
+    "semantic_hash": "e389beea08fe34c45c225eb835f86a44"
+  }
+}
